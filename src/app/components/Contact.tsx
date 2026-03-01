@@ -15,7 +15,7 @@ const Contact = () => {
             Let's build something amazing.
           </p>
           <a 
-            href="mailto:your@email.com" 
+            href="mailto:bramulupi@email.com" 
             className="inline-flex items-center gap-2 bg-mint-white text-dark-purple px-8 py-4 rounded-full font-bold hover:bg-teal-muted transition-colors"
           >
             Get in Touch <Mail size={20} />
@@ -29,10 +29,10 @@ const Contact = () => {
           </p>
           
           <div className="flex gap-8">
-            <a href="#" className="text-teal-muted hover:text-mint-white flex items-center gap-1 transition-colors">
+            <a href="https://github.com/Bram-o" className="text-teal-muted hover:text-mint-white flex items-center gap-1 transition-colors">
               Github <ArrowUpRight size={14} />
             </a>
-            <a href="#" className="text-teal-muted hover:text-mint-white flex items-center gap-1 transition-colors">
+            <a href="https://www.linkedin.com/in/bramuel-mulupi-55634a3b1/" className="text-teal-muted hover:text-mint-white flex items-center gap-1 transition-colors">
               LinkedIn <ArrowUpRight size={14} />
             </a>
           </div>

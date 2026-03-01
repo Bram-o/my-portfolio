@@ -25,7 +25,7 @@ const Hero = () => {
             <Link href="#projects" className="bg-royal-blue text-mint-white px-8 py-3 rounded-full font-semibold hover:scale-105 transition-transform shadow-lg shadow-royal-blue/20 text-center">
               View My Work
             </Link>
-            <Link href="#contact" className="border border-teal-muted text-teal-muted px-8 py-3 rounded-full font-semibold hover:bg-teal-muted hover:text-dark-purple transition-all text-center">
+            <Link href="https://wa.me/254708391663" className="border border-teal-muted text-teal-muted px-8 py-3 rounded-full font-semibold hover:bg-teal-muted hover:text-dark-purple transition-all text-center">
               Contact Me
             </Link>
           </div>

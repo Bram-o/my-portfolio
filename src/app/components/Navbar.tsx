@@ -24,7 +24,7 @@ const Navbar = () => {
               Projects
             </Link>
             <Link 
-              href="#contact" 
+              href="https://wa.me/254708391663" 
               className="bg-royal-blue text-mint-white px-5 py-2 rounded-full text-sm font-bold hover:shadow-[0_0_20px_rgba(14,70,163,0.4)] transition-all"
             >
               Hire Me
